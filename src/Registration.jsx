@@ -106,7 +106,7 @@ const Registration = () => {
             <div className="flex flex-col items-center text-center">
               <div className="w-48 h-48 bg-white border border-slate-300 rounded-lg p-2 flex items-center justify-center shadow-sm">
                 <img
-                  src={qrcode}
+                  src={fakeQr}
                   alt="Payment QR Code"
                   className="w-full h-full object-contain"
                 />
@@ -125,7 +125,7 @@ const Registration = () => {
               </p>
               {/* https://rzp.io/rzp/cutm-conferenceAISIGH2026 */}
               <a
-                href="https://rzp.io/rzp/cutm-conferenceAISIGH2026"
+                href="https://rzp.io/rzp/cutm-conferenceAIGAHHSFSDJAFHGJGddddsssGG"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-green-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-green-700 transition shadow-sm"
