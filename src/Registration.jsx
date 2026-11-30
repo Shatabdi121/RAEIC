@@ -1,6 +1,7 @@
 import React from 'react';
 import Carouselcard from "./Carouselcard";
 import qrcode from "../src/assets/qr-code.png"
+import fakeQr from "../src/assets/FakeQr.png"
 
 
 const Registration = () => {
@@ -105,7 +106,7 @@ const Registration = () => {
             <div className="flex flex-col items-center text-center">
               <div className="w-48 h-48 bg-white border border-slate-300 rounded-lg p-2 flex items-center justify-center shadow-sm">
                 <img
-                  src={qrcode}
+                  src={fakeQr}
                   alt="Payment QR Code"
                   className="w-full h-full object-contain"
                 />
@@ -122,8 +123,9 @@ const Registration = () => {
               <p className="text-sm text-slate-600">
                 You can also proceed directly with payment through our secure payment gateway portal.
               </p>
+              {/* https://rzp.io/rzp/cutm-conferenceAISIGH2026 */}
               <a
-                href="https://rzp.io/rzp/cutm-conferenceAISIGH2026"
+                href="https://rzp.io/dgsdgsgsgsgsgsgg"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-green-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-green-700 transition shadow-sm"
