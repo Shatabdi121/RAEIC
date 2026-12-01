@@ -285,11 +285,11 @@ const Header = () => {
   <div className="flex w-max flex-nowrap animate-[deadline-marquee_20s_linear_infinite] motion-reduce:animate-none">
     <span className="shrink-0 px-8 tracking-widest whitespace-nowrap text-2xl" aria-hidden="true">
       {/* 📢 FINAL EXTENSION OF PAPER SUBMISSION DEADLINE: 10 OCTOBER 2026 | NO FURTHER EXTENSION WILL BE GRANTED. */}
-    📢 Authors of accepted papers are requested to complete registration by 30th November 2026.
+    📢 All registered authors are required to submit their Camera-Ready Copy and eCF via CMT3 by 5:00 PM on 2 December 2026.
     </span>
     <span className="shrink-0 px-8 tracking-widest whitespace-nowrap text-2xl" aria-hidden="true">
       {/* 📢 FINAL EXTENSION OF PAPER SUBMISSION DEADLINE: 10 OCTOBER 2026 | NO FURTHER EXTENSION WILL BE GRANTED. */}
-    📢 Authors of accepted papers are requested to complete registration by 30th November 2026.
+    📢 All registered authors are required to submit their Camera-Ready Copy and eCF via CMT3 by 5:00 PM on 2 December 2026.
     </span>
   </div>
   <style>{`
