@@ -427,30 +427,6 @@ const Home = () => {
               Paper submission & acceptance milestones
             </p>
           </div>
-<div className="flex w-max flex-nowrap animate-[deadline-marquee_20s_linear_infinite] motion-reduce:animate-none">
-    <span className="shrink-0 px-8 tracking-widest whitespace-nowrap  text-white font-bold bg-blue-600" aria-hidden="true">
-      {/* 📢 Early Bird Registration for the conference has already begun */}
-    📢 Early Bird Registration for the conference has already begun.
-    </span>
-    <span className="shrink-0 px-8 tracking-widest whitespace-nowrap text-white font-bold bg-blue-600" aria-hidden="true">
-      {/* 📢 Early Bird Registration for the conference has already begun */}
-    📢 Early Bird Registration for the conference has already begun.
-    </span>
-    <span className="shrink-0 px-8 tracking-widest whitespace-nowrap text-white font-bold bg-blue-600" aria-hidden="true">
-      {/* 📢 Early Bird Registration for the conference has already begun */}
-    📢 Early Bird Registration for the conference has already begun.
-    </span>
-    <span className="shrink-0 px-8 tracking-widest whitespace-nowrap text-white font-bold bg-blue-600" aria-hidden="true">
-      {/* 📢 Early Bird Registration for the conference has already begun */}
-    📢 Early Bird Registration for the conference has already begun.
-    </span>
-  </div>
-  <style>{`
-    @keyframes deadline-marquee {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-  `}</style>
           <div class="flex items-center justify-center min-h-screen bg-gray-100 p-4">
             <div class="w-full max-max-w-md bg-gradient-to-b from-gray-200 to-gray-300 rounded-xl shadow-lg border border-gray-400 overflow-hidden">
               <div class="pt-8 pb-4 text-center">
