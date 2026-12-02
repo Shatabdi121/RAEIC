@@ -72,36 +72,11 @@ const CameraReadyPaperSubmission = () => {
           
 
           <li>
-            Please include the copyright notice on the left of the footer
-            section of the first page (not all pages) of your manuscript as
-            mentioned below.
-            <ul className="list-disc list-inside ml-6 mt-2 space-y-1">
-              <li>
-                For papers in which all authors are employed by the US
-                government, the copyright notice is: U.S. Government work not
-                protected by U.S. copyright
-              </li>
-              <li>
-                For papers in which all authors are employed by a Crown
-                government (UK, Canada, and Australia), the copyright notice is:
-                979-8-3315-7088-0/26/$31.00 ©2026 Crown
-              </li>
-              <li>
-                For papers in which all authors are employed by the European
-                Union, the copyright notice is: 979-8-3315-7088-0/26/$31.00
-                ©2026 European Union
-              </li>
-              <li>
-                For all other papers the copyright notice is:
-                979-8-3315-7088-0/26/$31.00 ©2026 IEEE
-              </li>
-            </ul>
+            Keep the Bottom-left footer of Page 1 leave blank , IEEE will stamp it automatically.
           </li>
 
           <li>
-            After implementing all corrections and putting copyright number in
-            the first page of your manuscript, follow the following process to
-            prepare Camera Ready submission through IEEE pdf-express:
+           Guidelines to prepare Camera Ready Copy:
             <ul className="list-disc list-inside ml-6 mt-2 space-y-1">
               <li>
                 Log in to the IEEE PDF eXpress TM site (
