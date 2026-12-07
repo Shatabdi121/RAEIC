@@ -1,6 +1,11 @@
 import React from 'react'
 import Carouselcard from "./Carouselcard";
 const PublicationAndTemp = () => {
+
+  const posterTemplateUrl = "https://docs.google.com/presentation/d/1mjekBwQtdUxb7W4WCj_TwkqcSC7-At7x/edit?usp=drive_link&ouid=108412754436419424693&rtpof=true&sd=true"
+  const guidelinesUrl = "https://docs.google.com/document/d/1Hxf4QdcVkuH5ivlg8ST26rrHBWR32m6l/edit?usp=drive_link&ouid=108412754436419424693&rtpof=true&sd=true"
+
+
   return (
     <>
    <section className="relative w-full mt-20 h-[220px] overflow-hidden rounded-2xl">
@@ -79,19 +84,23 @@ const PublicationAndTemp = () => {
             <p>
               <span className="font-semibold">
                 PPT Template:
-              </span>{" "}
-              <span className="text-slate-500">
-                (Will be updated soon)
               </span>
+              <a href={posterTemplateUrl} target="_blank" rel="noopener noreferrer">
+                    <button className="ml-8 pl-5 pr-5 pt-0 pb-0 bg-blue-600 text-white py-2 rounded-xl text-[13px] font-semibold hover:bg-blue-900 transition">
+                      DOWNLOAD
+                    </button>
+                  </a>
             </p>
 
             <p>
               <span className="font-semibold">
-                A0 Size Poster Template:
-              </span>{" "}
-              <span className="text-slate-500">
-                (Will be updated soon)
+                Guidelines for Presentation:
               </span>
+              <a href={guidelinesUrl} target="_blank" rel="noopener noreferrer">
+                    <button className="ml-8 pl-5 pr-5 pt-0 pb-0 bg-blue-600 text-white py-2 rounded-xl text-[13px] font-semibold hover:bg-blue-900 transition">
+                      DOWNLOAD
+                    </button>
+                  </a>
             </p>
 
           </div>
