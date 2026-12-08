@@ -100,6 +100,7 @@ const PublicationAndTemp = () => {
                     <button className="ml-8 pl-5 pr-5 pt-0 pb-0 bg-blue-600 text-white py-2 rounded-xl text-[13px] font-semibold hover:bg-blue-900 transition">
                       DOWNLOAD
                     </button>
+                    
                   </a>
             </p>
 
