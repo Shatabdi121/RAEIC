@@ -12,6 +12,7 @@ import newSpeaker from '../src/assets/newSpeaker.png'
 import newSpeaker2 from '../src/assets/newSpeaker2.png'
 import newSpeaker3 from '../src/assets/newSpeaker3.png'
 import newSpeaker4 from '../src/assets/newSpeaker4.png'
+import newSpeaker13 from '../src/assets/SpeakerImage13.jpeg'
 // Dynamic accent colors per speaker - each speaker has a unique palette
 const speakersData = [
   {
@@ -22,18 +23,18 @@ const speakersData = [
     gradient: "from-blue-600 via-indigo-600 to-purple-600",
     glow: "group-hover:shadow-blue-500/30",
     borderGlow: "group-hover:border-blue-400"
+  }
+  ,{
+    id: 11,
+    name: "Prof. (Dr.) Preeti Bajaj",
+    title: " Chair-Elect IEEE India Council",
+    image: speaker11Img,
+    gradient: "from-violet-600 via-purple-600 to-indigo-600",
+    glow: "group-hover:shadow-violet-500/30",
+    borderGlow: "group-hover:border-violet-400"
   },
   
   
-  {
-    id: 3,
-    name: "Dr. Bhabendu Mohanta",
-    title: "United Arab Emirates University, UAE",
-    image: newSpeaker3,
-    gradient: "from-emerald-500 via-teal-600 to-cyan-600",
-    glow: "group-hover:shadow-emerald-500/30",
-    borderGlow: "group-hover:border-emerald-400"
-  },
   {
     id: 4,
     name: "Prof. Ganapati Panda",
@@ -43,6 +44,25 @@ const speakersData = [
     glow: "group-hover:shadow-amber-500/30",
     borderGlow: "group-hover:border-amber-400"
   },
+  {
+    id: 8,
+    name: "Mr. Deepak Mathur",
+    title: "2024 IEEE Vice President, Member and Geographic Activities (MGA)",
+    image: speaker10Img,
+    gradient: "from-violet-600 via-purple-600 to-indigo-600",
+    glow: "group-hover:shadow-violet-500/30",
+    borderGlow: "group-hover:border-violet-400"
+  },
+  {
+    id: 18,
+    name: "Dr. Siba Kumar Udgata",
+    title: "University of Hyderabad",
+    image: newSpeaker13,
+    gradient: "from-violet-600 via-purple-600 to-indigo-600",
+    glow: "group-hover:shadow-violet-500/30",
+    borderGlow: "group-hover:border-violet-400"
+  },
+
   {
     id: 1,
     name: "Dr. Suman Sourav",
@@ -88,15 +108,7 @@ const speakersData = [
     glow: "group-hover:shadow-fuchsia-500/30",
     borderGlow: "group-hover:border-fuchsia-400"
   },
-  {
-    id: 8,
-    name: "Mr. Deepak Mathur",
-    title: "2024 IEEE Vice President, Member and Geographic Activities (MGA)",
-    image: speaker10Img,
-    gradient: "from-violet-600 via-purple-600 to-indigo-600",
-    glow: "group-hover:shadow-violet-500/30",
-    borderGlow: "group-hover:border-violet-400"
-  },
+  
  {
     id: 10,
     name: "Dr. Rasmita Samantaray",
@@ -106,18 +118,18 @@ const speakersData = [
     glow: "group-hover:shadow-violet-500/30",
     borderGlow: "group-hover:border-violet-400"
   },{
-    id: 11,
-    name: "Prof. (Dr.) Preeti Bajaj",
-    title: " Chair-Elect IEEE India Council",
-    image: speaker11Img,
-    gradient: "from-violet-600 via-purple-600 to-indigo-600",
-    glow: "group-hover:shadow-violet-500/30",
-    borderGlow: "group-hover:border-violet-400"
-  },{
     id: 12,
     name: "Sumanta Kumar Panda",
     title: "Independent Principal Consultant, Professional Engagement: Murex Product Trading & Risk Management  – Mizuho Bank, USA (Remote – UAE), Founder, Bright AI Vision",
     image: speaker12Img,
+    gradient: "from-emerald-500 via-teal-600 to-cyan-600",
+    glow: "group-hover:shadow-emerald-500/30",
+    borderGlow: "group-hover:border-emerald-400"
+  },{
+    id: 3,
+    name: "Dr. Bhabendu Mohanta",
+    title: "United Arab Emirates University, UAE",
+    image: newSpeaker3,
     gradient: "from-emerald-500 via-teal-600 to-cyan-600",
     glow: "group-hover:shadow-emerald-500/30",
     borderGlow: "group-hover:border-emerald-400"
