@@ -119,8 +119,8 @@ const speakersData = [
     borderGlow: "group-hover:border-violet-400"
   },{
     id: 12,
-    name: "Sumanta Kumar Panda",
-    title: "Independent Principal Consultant, Professional Engagement: Murex Product Trading & Risk Management  – Mizuho Bank, USA (Remote – UAE), Founder, Bright AI Vision",
+    name: "Mr. Sumanta Kumar Panda",
+    title: "Principal Consultant, Mizuho Bank, USA",
     image: speaker12Img,
     gradient: "from-emerald-500 via-teal-600 to-cyan-600",
     glow: "group-hover:shadow-emerald-500/30",
