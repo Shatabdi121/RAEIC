@@ -19,36 +19,36 @@ const speakersData = [
       name: "Dr. Suchismita Chinara",
       title: "NIT Rourkela",
       image: newSpeaker4,
-      gradient: "from-purple-600 via-violet-600 to-fuchsia-600",
-      glow: "group-hover:shadow-purple-500/30",
-      borderGlow: "group-hover:border-purple-400"
+      gradient: "from-sky-500 via-cyan-500 to-blue-500",
+        glow: "group-hover:shadow-sky-500/30",
+        borderGlow: "group-hover:border-sky-400"
     },
     {
       id: 3,
       name: "Prof.Renu Sharma",
       title: "Addl. Dean Student Affairs ,FET, Siksha ‘O’ Anusandhan University",
       image: newSpeaker122,
-      gradient: "from-purple-600 via-violet-600 to-fuchsia-600",
-      glow: "group-hover:shadow-purple-500/30",
-      borderGlow: "group-hover:border-purple-400"
+      gradient: "from-amber-500 via-orange-500 to-red-500",
+      glow: "group-hover:shadow-amber-500/30",
+      borderGlow: "group-hover:border-amber-400"
     },
     {
       id: 4,
       name: "Ms. Lopa Mishra Jana",
       title: "Chief Executive Officer · AIC-SOA FOUNDATION",
       image: newSpeaker123,
-      gradient: "from-purple-600 via-violet-600 to-fuchsia-600",
-      glow: "group-hover:shadow-purple-500/30",
-      borderGlow: "group-hover:border-purple-400"
+      gradient: "from-emerald-500 via-teal-600 to-cyan-600",
+      glow: "group-hover:shadow-emerald-500/30",
+      borderGlow: "group-hover:border-emerald-400"
     },
     {
       id: 5,
       name: "Dr. Sakunta Mohapatra",
       title: "Chair WiE IEEE Bhubaneswar Section",
       image: newSpeaker124,
-      gradient: "from-purple-600 via-violet-600 to-fuchsia-600",
-      glow: "group-hover:shadow-purple-500/30",
-      borderGlow: "group-hover:border-purple-400"
+      gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
+      glow: "group-hover:shadow-fuchsia-500/30",
+      borderGlow: "group-hover:border-fuchsia-400"
     },
 ]
   
