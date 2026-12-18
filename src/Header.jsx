@@ -77,7 +77,7 @@ const Header = () => {
                 <span className="nav-link cursor-pointer">SPEAKERS</span>
                 <div className="absolute left-0 mt-2 w-56 bg-[#E7ECFF] rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition">
                   <Link to="/keynote-speakers" className="dropdown-link">
-                    Keynote Speakers
+                    Guests & Speakers
                   </Link>
                   <Link to="/wie-speakers" className="dropdown-link">
                     WIE Speakers
@@ -196,7 +196,7 @@ const Header = () => {
                   {openSpeakers && (
                     <div className="ml-4 rounded-md bg-[#E7ECFF] shadow-md flex flex-col">
                       <Link to="/keynote-speakers" className="dropdown-link" onClick={handleNavClick}>
-                        Keynote Speakers
+                        Guests & Speakers
                       </Link>
                       <Link to="/wie-speakers" className="dropdown-link" onClick={handleNavClick}>
                         WIE Speakers

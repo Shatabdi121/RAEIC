@@ -1,11 +1,31 @@
 import React from 'react'
 import Carouselcard from "./Carouselcard";
+import newSpeaker101 from "../src/assets/spk2.jpg"
+import newSpeaker104 from "../src/assets/spk3.jpg"
 import newSpeaker119 from "../src/assets/spk19.jpg"
 import newSpeaker120 from "../src/assets/spk20.jpg"
 import newSpeaker121 from "../src/assets/spk21.jpg"
 
 
 const speakersData = [
+  {
+      id: 19,
+      name: "Prof. Ashok Tripathy",
+      title: "Former Director General of CPRI (Bengaluru)",
+      image: newSpeaker101,
+      gradient: "from-rose-500 via-pink-500 to-red-500",
+      glow: "group-hover:shadow-rose-500/30",
+      borderGlow: "group-hover:border-rose-400"
+    },
+    {
+      id: 20,
+      name: "Shri Hare Krishna Ratha",
+      title: "Former Director of ITR, Chandipur",
+      image: newSpeaker104,
+      gradient: "from-orange-500 via-amber-500 to-yellow-500",
+      glow: "group-hover:shadow-orange-500/30",
+      borderGlow: "group-hover:border-orange-400"
+    },
   {
       id: 119,
       name: "Dr. Ashwini Kumar Rath",
@@ -25,7 +45,7 @@ const speakersData = [
       borderGlow: "group-hover:border-zinc-400"
     }, {
       id: 121,
-      name: " Mr. Managovinda Mishra",
+      name: "Mr. Managovinda Mishra",
       title: "Managing Director of NEMHANS Solutions Pvt. Ltd, Bhubaneswar",
       image: newSpeaker121,
       gradient: "from-neutral-600 via-stone-600 to-zinc-700",
@@ -47,7 +67,7 @@ const IndustrySpeakers = () => {
         </div>
 
         {/* VIBRANT GRADIENT OVERLAY */}
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/90 via-blue-950/85 to-indigo-950/90 backdrop-blur-xs" />
+        <div className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/90 via-blue-950/85 to-indigo-950/90 backdrop-blur-sm" />
 
         {/* HERO CONTENT */}
         <div className="relative z-20 h-full flex flex-col items-center justify-center text-center px-4 sm:px-8 gap-3">
