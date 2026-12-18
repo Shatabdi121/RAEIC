@@ -25,7 +25,7 @@ const speakersData = [
     },
     {
       id: 3,
-      name: "Prof.Renu Sharma",
+      name: "Prof. Renu Sharma",
       title: "Addl. Dean Student Affairs ,FET, Siksha ‘O’ Anusandhan University",
       image: newSpeaker122,
       gradient: "from-amber-500 via-orange-500 to-red-500",
