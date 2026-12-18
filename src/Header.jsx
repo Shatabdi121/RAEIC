@@ -82,8 +82,8 @@ const Header = () => {
                   <Link to="/wie-speakers" className="dropdown-link">
                     WIE Speakers
                   </Link>
-                  <Link to="/penalties" className="dropdown-link">
-                    Penalties
+                  <Link to="/industry-speakers" className="dropdown-link">
+                    Industry Speakers
                   </Link>
                 </div>
               </div>
@@ -201,8 +201,8 @@ const Header = () => {
                       <Link to="/wie-speakers" className="dropdown-link" onClick={handleNavClick}>
                         WIE Speakers
                       </Link>
-                      <Link to="/penalties" className="dropdown-link" onClick={handleNavClick}>
-                        Penalties
+                      <Link to="/industry-speakers" className="dropdown-link" onClick={handleNavClick}>
+                        Industry Speakers
                       </Link>
                     </div>
                   )}

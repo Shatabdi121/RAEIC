@@ -64,8 +64,8 @@ lazy: lazyPage(() => import("./Accomodation.jsx")),
         lazy: lazyPage(() => import("./Patrons.jsx")),
       },
       {
-        path: "/penalties",
-        lazy: lazyPage(() => import("./Penalties.jsx")),
+        path: "/industry-speakers",
+        lazy: lazyPage(() => import("./IndustrySpeakers.jsx")),
       },
       {
         path: "/poster-presentation",

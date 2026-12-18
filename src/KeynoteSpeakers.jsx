@@ -13,6 +13,14 @@ import newSpeaker2 from '../src/assets/newSpeaker2.png'
 import newSpeaker3 from '../src/assets/newSpeaker3.png'
 import newSpeaker4 from '../src/assets/newSpeaker4.png'
 import newSpeaker13 from '../src/assets/SpeakerImage13.jpeg'
+import newSpeaker100 from "../src/assets/spk1.webp"
+import newSpeaker101 from "../src/assets/spk2.jpg"
+import newSpeaker102 from "../src/assets/spk4.jpeg"
+import newSpeaker103 from "../src/assets/spk5.jpeg"
+import newSpeaker104 from "../src/assets/spk3.jpg"
+import newSpeaker119 from "../src/assets/spk19.jpg"
+import newSpeaker120 from "../src/assets/spk20.jpg"
+import newSpeaker121 from "../src/assets/spk21.jpg"
 // Dynamic accent colors per speaker - each speaker has a unique palette
 const speakersData = [
   {
@@ -49,37 +57,81 @@ const speakersData = [
     name: "Mr. Deepak Mathur",
     title: "2024 IEEE Vice President, Member and Geographic Activities (MGA)",
     image: speaker10Img,
-    gradient: "from-violet-600 via-purple-600 to-indigo-600",
-    glow: "group-hover:shadow-violet-500/30",
-    borderGlow: "group-hover:border-violet-400"
+    gradient: "from-sky-500 via-cyan-500 to-blue-500",
+    glow: "group-hover:shadow-sky-500/30",
+    borderGlow: "group-hover:border-sky-400"
   },
   {
     id: 18,
     name: "Dr. Siba Kumar Udgata",
     title: "University of Hyderabad",
     image: newSpeaker13,
-    gradient: "from-violet-600 via-purple-600 to-indigo-600",
-    glow: "group-hover:shadow-violet-500/30",
-    borderGlow: "group-hover:border-violet-400"
+    gradient: "from-emerald-500 via-teal-600 to-cyan-600",
+    glow: "group-hover:shadow-emerald-500/30",
+    borderGlow: "group-hover:border-emerald-400"
   },
-
+  {
+    id: 18,
+    name: "Prof. (Dr.) Subhransu Ranjan Samantaray",
+    title: "Chair IEEE BBSR Section, IIT BBSR",
+    image: newSpeaker100,
+    gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
+    glow: "group-hover:shadow-fuchsia-500/30",
+    borderGlow: "group-hover:border-fuchsia-400"
+  },
+{
+    id: 19,
+    name: "Prof. Ashok Tripathy",
+    title: "Former Director General of CPRI (Bengaluru)",
+    image: newSpeaker101,
+    gradient: "from-rose-500 via-pink-500 to-red-500",
+    glow: "group-hover:shadow-rose-500/30",
+    borderGlow: "group-hover:border-rose-400"
+  },
+  {
+    id: 20,
+    name: "Shri Hare Krishna Ratha",
+    title: "Former Director of ITR, Chandipur",
+    image: newSpeaker104,
+    gradient: "from-orange-500 via-amber-500 to-yellow-500",
+    glow: "group-hover:shadow-orange-500/30",
+    borderGlow: "group-hover:border-orange-400"
+  },
+    {
+    id: 21,
+    name: "Shri Manas Ranjan Panda",
+    title: "Scientist 'G' / Jurisdictional Director, STPI Bhubaneswar",
+    image: newSpeaker102,
+    gradient: "from-cyan-500 via-sky-500 to-indigo-500",
+    glow: "group-hover:shadow-cyan-500/30",
+    borderGlow: "group-hover:border-cyan-400"
+  },
+  {
+    id: 22,
+    name: " Prof. (Dr.) Tapan Kumar Gandhi",
+    title: "New York University",
+    image: newSpeaker103,
+    gradient: "from-lime-500 via-green-500 to-emerald-500",
+    glow: "group-hover:shadow-lime-500/30",
+    borderGlow: "group-hover:border-lime-400"
+  },
   {
     id: 1,
     name: "Dr. Suman Sourav",
     title: "Aalborg University, Denmark",
     image: newSpeaker,
-    gradient: "from-amber-500 via-orange-500 to-red-500",
-    glow: "group-hover:shadow-amber-500/30",
-    borderGlow: "group-hover:border-amber-400"
+    gradient: "from-red-600 via-rose-600 to-pink-600",
+    glow: "group-hover:shadow-red-500/30",
+    borderGlow: "group-hover:border-red-400"
   },
   {
     id: 2,
     name: "Sangita Satapathy",
     title: "Senior Cloud Platform Engineer, Royal Sutton Coldfield, England, United Kingdom",
     image: newSpeaker2,
-    gradient: "from-blue-600 via-indigo-600 to-purple-600",
-    glow: "group-hover:shadow-blue-500/30",
-    borderGlow: "group-hover:border-blue-400"
+    gradient: "from-indigo-600 via-blue-600 to-sky-500",
+    glow: "group-hover:shadow-indigo-500/30",
+    borderGlow: "group-hover:border-indigo-400"
   },
   
   {
@@ -87,26 +139,26 @@ const speakersData = [
     name: "Dr. Akshaya Kumar Moharana",
     title: "EEPlus, Inc., Engineering consultant, in Irving, Texas, United States",
     image: speaker2Img,
-    gradient: "from-emerald-500 via-teal-600 to-cyan-600",
-    glow: "group-hover:shadow-emerald-500/30",
-    borderGlow: "group-hover:border-emerald-400"
+    gradient: "from-teal-500 via-cyan-600 to-blue-600",
+    glow: "group-hover:shadow-teal-500/30",
+    borderGlow: "group-hover:border-teal-400"
   },
   {
     id: 7,
     name: "Ms. Padmaja Pulivarthy",
     title: "Enterprise Data Systems Architect, Sr Software Engineer, Samsung Semiconductor, United States",
     image: speaker3Img,
-    gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
-    glow: "group-hover:shadow-fuchsia-500/30",
-    borderGlow: "group-hover:border-fuchsia-400"
+    gradient: "from-pink-500 via-fuchsia-500 to-purple-600",
+    glow: "group-hover:shadow-pink-500/30",
+    borderGlow: "group-hover:border-pink-400"
   }, {
     id: 9,
     name: "Dr. Suchismita Chinara",
     title: "NIT Rourkela",
     image: newSpeaker4,
-    gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
-    glow: "group-hover:shadow-fuchsia-500/30",
-    borderGlow: "group-hover:border-fuchsia-400"
+    gradient: "from-purple-600 via-violet-600 to-fuchsia-600",
+    glow: "group-hover:shadow-purple-500/30",
+    borderGlow: "group-hover:border-purple-400"
   },
   
  {
@@ -114,25 +166,51 @@ const speakersData = [
     name: "Dr. Rasmita Samantaray",
     title: "Senior Engineer, Hyundai Motor Europe Technical Centre, Germany",
     image: speaker5Img,
-    gradient: "from-violet-600 via-purple-600 to-indigo-600",
-    glow: "group-hover:shadow-violet-500/30",
-    borderGlow: "group-hover:border-violet-400"
+    gradient: "from-yellow-400 via-amber-500 to-orange-500",
+    glow: "group-hover:shadow-yellow-500/30",
+    borderGlow: "group-hover:border-yellow-400"
   },{
     id: 12,
     name: "Mr. Sumanta Kumar Panda",
     title: "Principal Consultant, Mizuho Bank, USA",
     image: speaker12Img,
-    gradient: "from-emerald-500 via-teal-600 to-cyan-600",
-    glow: "group-hover:shadow-emerald-500/30",
-    borderGlow: "group-hover:border-emerald-400"
+    gradient: "from-green-500 via-lime-500 to-emerald-600",
+    glow: "group-hover:shadow-green-500/30",
+    borderGlow: "group-hover:border-green-400"
   },{
     id: 3,
     name: "Dr. Bhabendu Mohanta",
     title: "United Arab Emirates University, UAE",
     image: newSpeaker3,
-    gradient: "from-emerald-500 via-teal-600 to-cyan-600",
-    glow: "group-hover:shadow-emerald-500/30",
-    borderGlow: "group-hover:border-emerald-400"
+    gradient: "from-slate-500 via-slate-600 to-gray-700",
+    glow: "group-hover:shadow-slate-500/30",
+    borderGlow: "group-hover:border-slate-400"
+  },
+  {
+    id: 119,
+    name: "Dr. Ashwini Kumar Rath",
+    title: "CEO Batoi Systems Bhubaneswar",
+    image: newSpeaker119,
+    gradient: "from-stone-500 via-amber-700 to-orange-700",
+    glow: "group-hover:shadow-stone-500/30",
+    borderGlow: "group-hover:border-stone-400"
+  },
+  {
+    id: 120,
+    name: "Prof. Manmath Kumar Badapanda",
+    title: "Raja Ramanna Chair, Institute of Physics,  Bhubaneswar",
+    image: newSpeaker120,
+    gradient: "from-zinc-500 via-gray-600 to-slate-700",
+    glow: "group-hover:shadow-zinc-500/30",
+    borderGlow: "group-hover:border-zinc-400"
+  }, {
+    id: 121,
+    name: " Mr. Managovinda Mishra",
+    title: "Managing Director of NEMHANS Solutions Pvt. Ltd, Bhubaneswar",
+    image: newSpeaker121,
+    gradient: "from-neutral-600 via-stone-600 to-zinc-700",
+    glow: "group-hover:shadow-neutral-500/30",
+    borderGlow: "group-hover:border-neutral-400"
   },
 ];
 
@@ -171,7 +249,7 @@ const KeynoteSpeakers = () => {
                 "2px 2px 0 rgba(0,0,0,0.5), 4px 4px 0 rgba(0,0,0,0.4)",
             }}
           >
-            KEYNOTE SPEAKERS
+            GUESTS & SPEAKERS
           </h1>
 
           {/* SUBTITLE */}
