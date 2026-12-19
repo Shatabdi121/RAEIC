@@ -120,7 +120,8 @@ const IndustrySpeakers = () => {
 
             {/* SPEAKER IMAGE CONTAINER */}
             <div className="relative mb-5 flex-shrink-0">
-              {/* ANIMATED GRADIENT RING */}
+              {/* ANIMATED GRADIENT RING 
+              */}
               <div className={`p-1 rounded-full bg-gradient-to-tr ${speaker.gradient} shadow-md group-hover:shadow-lg transition-all duration-500 group-hover:scale-105`}>
                 <div className="w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden bg-slate-100 border-2 border-white">
                   <img

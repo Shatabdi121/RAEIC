@@ -21,6 +21,8 @@ import newSpeaker104 from "../src/assets/spk3.jpg"
 import newSpeaker119 from "../src/assets/spk19.jpg"
 import newSpeaker120 from "../src/assets/spk20.jpg"
 import newSpeaker121 from "../src/assets/spk21.jpg"
+
+import newSpeaker124 from "../src/assets/spk25.jpeg"
 // Dynamic accent colors per speaker - each speaker has a unique palette
 const speakersData = [
   {
@@ -212,6 +214,15 @@ const speakersData = [
     glow: "group-hover:shadow-neutral-500/30",
     borderGlow: "group-hover:border-neutral-400"
   },
+  {
+        id: 125,
+        name: "Mr. Subrat Tarenia",
+        title: ", Regional Director -APAC RPA & Head of APAC Bid management, SAP",
+        image: newSpeaker124,
+        gradient: "from-neutral-600 via-stone-600 to-zinc-700",
+        glow: "group-hover:shadow-neutral-500/30",
+        borderGlow: "group-hover:border-neutral-400"
+      },
 ];
 
 const KeynoteSpeakers = () => {
