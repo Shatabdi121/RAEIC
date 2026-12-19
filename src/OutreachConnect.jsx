@@ -2,65 +2,75 @@ import outreachProfileOne from "./assets/outreach1.jpeg";
 import outreachProfileTwo from "./assets/outreach2.jpeg";
 
 const OutreachConnect = () => (
-    <section className="bg-slate-50 px-4 py-14 sm:px-6 lg:px-8">
+    <section className="bg-slate-50 px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="mx-auto max-w-6xl">
-            <blockquote className="mx-auto mb-16 max-w-3xl rounded-2xl bg-blue-50 px-6 py-10 text-center shadow-sm sm:px-10">
-                <p className="animate-fadeIn text-2xl font-semibold leading-relaxed text-blue-900 motion-reduce:animate-none sm:text-3xl">
+            <blockquote className="mx-auto mb-12 max-w-3xl rounded-3xl bg-blue-50 px-5 py-8 text-center shadow-sm sm:mb-16 sm:px-10 sm:py-10">
+                <p className="animate-fadeIn text-xl font-semibold leading-relaxed text-blue-900 motion-reduce:animate-none sm:text-2xl lg:text-3xl">
                     “Empowering Young Minds: Connecting Students with AI Experts to Explore the Future of Learning”
                 </p>
-                <cite className="mt-4 block animate-fadeIn text-sm font-medium not-italic tracking-wide text-slate-600 motion-reduce:animate-none">
+                <cite className="mt-4 block animate-fadeIn text-xs font-semibold uppercase tracking-widest not-italic text-slate-600 motion-reduce:animate-none sm:text-sm">
                     Outreach Connect
                 </cite>
             </blockquote>
 
-            <div className="mx-auto max-w-4xl space-y-16">
-                <article className="grid items-center gap-8 md:grid-cols-2 md:gap-12">
-                    <div className="group relative mx-auto w-full max-w-xs transition-transform duration-500 ease-out hover:-translate-y-1 motion-reduce:transition-none">
+            <div className="mx-auto max-w-4xl space-y-12 sm:space-y-16 lg:space-y-20">
+                {/* Profile 1 */}
+                <article className="grid items-center gap-6 sm:gap-8 md:grid-cols-2 md:gap-12">
+                    <div className="group relative mx-auto w-56 transition-transform duration-500 ease-out hover:-translate-y-1 motion-reduce:transition-none sm:w-64 md:w-72">
+                        {/* Squircle gradient backdrop */}
                         <div
                             aria-hidden="true"
-                            className="absolute inset-1 rotate-6 rounded-[50%] bg-gradient-to-br from-blue-400 via-cyan-300 to-blue-700 transition-transform duration-500 ease-out group-hover:rotate-0 motion-reduce:transition-none"
+                            className="absolute inset-0 rotate-6 rounded-[30%] bg-gradient-to-br from-blue-400 via-cyan-300 to-blue-700 transition-transform duration-500 ease-out group-hover:rotate-0 motion-reduce:transition-none"
                         />
-                        <img
-                            src={outreachProfileOne}
-                            alt="Portrait featured in the Outreach Connect section"
-                            className="relative aspect-[4/5] w-full rounded-[50%] border-4 border-white object-cover shadow-xl transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none"
-                        />
+                        {/* Superellipse portrait frame */}
+                        <div className="relative aspect-square w-full overflow-hidden rounded-[30%] border-4 border-white bg-white shadow-xl">
+                            <img
+                                src={outreachProfileOne}
+                                alt="Dr. Ishab Mishra"
+                                className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none"
+                            />
+                        </div>
                     </div>
                     <div className="text-center md:text-left">
-                        <h2 className="animate-fadeIn text-2xl font-bold text-blue-900 motion-reduce:animate-none sm:text-3xl">
+                        <h2 className="animate-fadeIn text-2xl font-bold tracking-tight text-blue-900 motion-reduce:animate-none sm:text-3xl">
                             Dr. Ishab Mishra
                         </h2>
-                        <p className="mt-4 animate-fadeIn text-lg leading-8 text-slate-700 motion-reduce:animate-none">
-                            Womens College Khordha
+                        <p className="mt-2 animate-fadeIn text-base font-medium text-slate-600 motion-reduce:animate-none sm:mt-3 sm:text-lg">
+                            Women's College, Khordha
                         </p>
                     </div>
                 </article>
 
-                <article className="grid items-center gap-8 md:grid-cols-2 md:gap-12">
+                {/* Profile 2 */}
+                <article className="grid items-center gap-6 sm:gap-8 md:grid-cols-2 md:gap-12">
                     <div className="order-2 text-center md:order-1 md:text-right">
-                        <h2 className="animate-fadeIn text-2xl font-bold text-blue-900 motion-reduce:animate-none sm:text-3xl">
+                        <h2 className="animate-fadeIn text-2xl font-bold tracking-tight text-blue-900 motion-reduce:animate-none sm:text-3xl">
                             Dr. Mousumi Patel
                         </h2>
-                        <p className="mt-4 animate-fadeIn text-lg leading-8 text-slate-700 motion-reduce:animate-none">
-                            Womens College Khordha
+                        <p className="mt-2 animate-fadeIn text-base font-medium text-slate-600 motion-reduce:animate-none sm:mt-3 sm:text-lg">
+                            Women's College, Khordha
                         </p>
                     </div>
-                    <div className="group relative order-1 mx-auto w-full max-w-xs transition-transform duration-500 ease-out hover:-translate-y-1 motion-reduce:transition-none md:order-2">
+                    <div className="group relative order-1 mx-auto w-56 transition-transform duration-500 ease-out hover:-translate-y-1 motion-reduce:transition-none sm:w-64 md:order-2 md:w-72">
+                        {/* Squircle gradient backdrop */}
                         <div
                             aria-hidden="true"
-                            className="absolute inset-1 -rotate-6 rounded-[50%] bg-gradient-to-br from-cyan-300 via-blue-400 to-blue-700 transition-transform duration-500 ease-out group-hover:rotate-0 motion-reduce:transition-none"
+                            className="absolute inset-0 -rotate-6 rounded-[30%] bg-gradient-to-br from-cyan-300 via-blue-400 to-blue-700 transition-transform duration-500 ease-out group-hover:rotate-0 motion-reduce:transition-none"
                         />
-                        <img
-                            src={outreachProfileTwo}
-                            alt="Portrait featured in the Outreach Connect section"
-                            className="relative aspect-[4/5] w-full rounded-[50%] border-4 border-white object-cover shadow-xl transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none"
-                        />
+                        {/* Superellipse portrait frame */}
+                        <div className="relative aspect-square w-full overflow-hidden rounded-[30%] border-4 border-white bg-white shadow-xl">
+                            <img
+                                src={outreachProfileTwo}
+                                alt="Dr. Mousumi Patel"
+                                className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none"
+                            />
+                        </div>
                     </div>
                 </article>
             </div>
 
-            <div className="mt-16 rounded-2xl bg-blue-900 px-6 py-8 text-center shadow-lg sm:px-10">
-                <p className="mx-auto max-w-4xl animate-fadeIn text-lg leading-8 text-white motion-reduce:animate-none">
+            <div className="mt-12 rounded-3xl bg-blue-900 px-5 py-7 text-center shadow-lg sm:mt-16 sm:px-10 sm:py-10">
+                <p className="mx-auto max-w-4xl animate-fadeIn text-base leading-7 text-blue-50 motion-reduce:animate-none sm:text-lg sm:leading-8">
                     As part of our commitment to promoting AI awareness and education, 60 students from Women's College, Khordha, will participate in an Outreach Program on the second day of the conference. The students will interact with distinguished speakers and delegates, gaining valuable insights into the applications of Artificial Intelligence in education, learning, and future academic pursuits.
                 </p>
             </div>
