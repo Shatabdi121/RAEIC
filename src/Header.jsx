@@ -22,7 +22,7 @@ const Header = () => {
   const downloadUrl = `https://drive.google.com/file/d/1GawhLlsRIEdLSg8Zjo419YYiAqLw2Q8T/view`;
 
   return (
-    <>
+     <>
       {/* --- NAVBAR --- */}
       <nav className="fixed top-0 left-0 w-full h-20 z-50 bg-[#E7ECFF] border-b border-blue-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full">
@@ -110,9 +110,9 @@ const Header = () => {
               </div>
 
               <Link to="/accomodation" className="nav-link">ACCOMODATION</Link>
-              <HashLink smooth to="/#schedule" className="nav-link">SCHEDULE</HashLink>
               <Link to="/sponsership" className="nav-link">SPONSORSHIP</Link>
               <Link to="/poster-presentation" className="nav-link whitespace-nowrap">POSTER CFP</Link>
+              <Link to="/outreach-connect" className="nav-link">OUTREACH CONNECT</Link>
               {/* CTA BUTTONS */}
               <Link to="/registration">
                 <button className="bg-blue-600 text-white px-5 py-2 rounded-full text-[13px] font-semibold hover:bg-blue-900 transition">
@@ -242,10 +242,7 @@ const Header = () => {
                     ACCOMODATION
                   </Link>
 
-                  {/* SCHEDULE */}
-                  <HashLink smooth to="/#schedule" className="nav-link" onClick={handleNavClick}>
-                    SCHEDULE
-                  </HashLink>
+                  
 
                   {/* SPONSORSHIP */}
                   <Link to="/sponsership" className="nav-link" onClick={handleNavClick}>
@@ -254,6 +251,9 @@ const Header = () => {
 
                   <Link to="/poster-presentation" className="nav-link whitespace-nowrap" onClick={handleNavClick}>
                     POSTER CFP
+                  </Link>
+                  <Link to="/outreach-connect" className="nav-link whitespace-nowrap" onClick={handleNavClick}>
+                    OUTREACH CONNECT
                   </Link>
 
                   {/* CTA BUTTONS */}

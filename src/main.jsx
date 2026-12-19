@@ -72,6 +72,10 @@ lazy: lazyPage(() => import("./Accomodation.jsx")),
         lazy: lazyPage(() => import("./PosterPresentation.jsx")),
       },
       {
+        path: "/outreach-connect",
+        lazy: lazyPage(() => import("./OutreachConnect.jsx")),
+      },
+      {
         path: "/publication-and-templates",
         lazy: lazyPage(() => import("./PublicationAndTemp.jsx")),
       },
