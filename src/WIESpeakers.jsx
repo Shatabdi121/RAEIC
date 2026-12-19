@@ -43,7 +43,7 @@ const speakersData = [
     },
     {
       id: 5,
-      name: "Dr. Sakunta Mohapatra",
+      name: "Dr. Sakuntala Mohapatra",
       title: "Chair WiE IEEE Bhubaneswar Section",
       image: newSpeaker124,
       gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
