@@ -90,7 +90,7 @@ const OutreachConnect = () => (
                             Dr. Ashis Kumar Pati
                         </h2>
                         <p className="mt-2 animate-fadeIn text-base font-medium text-slate-600 motion-reduce:animate-none sm:mt-3 sm:text-lg">
-                            Resource Person for outreach program, <br/>SOA   University, Bhubaneswar 
+                            Resource Person for Outreach Program, <br/>SOA   University, Bhubaneswar 
                         </p>
                     </div>
                 </article>

@@ -47,7 +47,7 @@ const speakersData = [
   
   {
     id: 4,
-    name: "Prof. Ganapati Panda",
+    name: "Prof. Dr. Ganapati Panda",
     title: "Research Advisor, CGU, Odisha, Former Deputy Director of IIT, Bhubaneswar, India",
     image: speaker4Img,
     gradient: "from-amber-500 via-orange-500 to-red-500",
@@ -65,7 +65,7 @@ const speakersData = [
   },
   {
     id: 18,
-    name: "Dr. Siba Kumar Udgata",
+    name: "Prof. (Dr.) Siba Kumar Udgata",
     title: "University of Hyderabad",
     image: newSpeaker13,
     gradient: "from-emerald-500 via-teal-600 to-cyan-600",
@@ -128,7 +128,7 @@ const speakersData = [
   },
   {
     id: 2,
-    name: "Sangita Satapathy",
+    name: "Ms. Sangita Satapathy",
     title: "Senior Cloud Platform Engineer, Royal Sutton Coldfield, England, United Kingdom",
     image: newSpeaker2,
     gradient: "from-indigo-600 via-blue-600 to-sky-500",
