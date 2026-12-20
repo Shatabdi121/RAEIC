@@ -47,7 +47,7 @@ const speakersData = [
   
   {
     id: 4,
-    name: "Prof. Dr. Ganapati Panda",
+    name: "Prof. (Dr.) Ganapati Panda",
     title: "Research Advisor, CGU, Odisha, Former Deputy Director of IIT, Bhubaneswar, India",
     image: speaker4Img,
     gradient: "from-amber-500 via-orange-500 to-red-500",
