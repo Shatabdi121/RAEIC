@@ -1,6 +1,8 @@
 import outreachProfileOne from "./assets/outreach1.jpeg";
 import outreachProfileTwo from "./assets/outreach2.jpeg";
 
+import outreachProfileThree from "./assets/outreach3.jpeg";
+
 const OutreachConnect = () => (
     <section className="bg-slate-50 px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="mx-auto max-w-6xl">
@@ -65,6 +67,31 @@ const OutreachConnect = () => (
                                 className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none"
                             />
                         </div>
+                    </div>
+                </article>
+
+                {/* Profile 3 */}
+                <article className="grid items-center gap-6 sm:gap-8 md:grid-cols-2 md:gap-12">
+                    <div className="group relative mx-auto w-56 transition-transform duration-500 ease-out hover:-translate-y-1 motion-reduce:transition-none sm:w-64 md:w-72">
+                        <div
+                            aria-hidden="true"
+                            className="absolute inset-0 rotate-6 rounded-[30%] bg-gradient-to-br from-blue-400 via-cyan-300 to-blue-700 transition-transform duration-500 ease-out group-hover:rotate-0 motion-reduce:transition-none"
+                        />
+                        <div className="relative aspect-square w-full overflow-hidden rounded-[30%] border-4 border-white bg-white shadow-xl">
+                            <img
+                                src={outreachProfileThree}
+                                alt="Dr. Ashis Kumar Pati"
+                                className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transition-none"
+                            />
+                        </div>
+                    </div>
+                    <div className="text-center md:text-left">
+                        <h2 className="animate-fadeIn text-2xl font-bold tracking-tight text-blue-900 motion-reduce:animate-none sm:text-3xl">
+                            Dr. Ashis Kumar Pati
+                        </h2>
+                        <p className="mt-2 animate-fadeIn text-base font-medium text-slate-600 motion-reduce:animate-none sm:mt-3 sm:text-lg">
+                            Resource Person for outreach program, <br/>SOA   University, Bhubaneswar 
+                        </p>
                     </div>
                 </article>
             </div>
