@@ -13,7 +13,15 @@ import speaker2Img from '../src/assets/keynoteSpeaker2.png';
 
 
 const speakersData = [
-  
+   {
+      id: 120,
+      name: "Prof. Manmath Kumar Badapanda",
+      title: "Raja Ramanna Chair, Institute of Physics,  Bhubaneswar",
+      image: newSpeaker120,
+      gradient: "from-zinc-500 via-gray-600 to-slate-700",
+      glow: "group-hover:shadow-zinc-500/30",
+      borderGlow: "group-hover:border-zinc-400"
+    },
   {
       id: 119,
       name: "Dr. Ashwini Kumar Rath",
@@ -23,15 +31,7 @@ const speakersData = [
       glow: "group-hover:shadow-stone-500/30",
       borderGlow: "group-hover:border-stone-400"
     },
-    {
-      id: 120,
-      name: "Prof. Manmath Kumar Badapanda",
-      title: "Raja Ramanna Chair, Institute of Physics,  Bhubaneswar",
-      image: newSpeaker120,
-      gradient: "from-zinc-500 via-gray-600 to-slate-700",
-      glow: "group-hover:shadow-zinc-500/30",
-      borderGlow: "group-hover:border-zinc-400"
-    }, {
+   , {
       id: 121,
       name: "Mr. Managovinda Mishra",
       title: "Managing Director of NEMHANS Solutions Pvt. Ltd, Bhubaneswar",

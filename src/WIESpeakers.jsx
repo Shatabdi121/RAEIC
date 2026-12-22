@@ -63,18 +63,18 @@ const speakersData = [
       glow: "group-hover:shadow-fuchsia-500/30",
       borderGlow: "group-hover:border-fuchsia-400"
     },{
-      id: 7,
-      name: "Dr. Ranjeeta Patel",
-      title: "Associate Professor & Dean(UG) CUPP, SoEE, KIIT-DU, Bhubaneswar",
-      image: newSpeaker201,
-      gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
-      glow: "group-hover:shadow-fuchsia-500/30",
-      borderGlow: "group-hover:border-fuchsia-400"
-    },{
       id: 8,
       name: "Prof. (Dr.) Anita Patra",
       title: "Registrar and Professor, School of Management, Centurion University of Technology and Management",
       image: newSpeaker202,
+      gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
+      glow: "group-hover:shadow-fuchsia-500/30",
+      borderGlow: "group-hover:border-fuchsia-400"
+    },{
+      id: 7,
+      name: "Dr. Ranjeeta Patel",
+      title: "Associate Professor & Dean(UG) CUPP, SoEE, KIIT-DU, Bhubaneswar",
+      image: newSpeaker201,
       gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
       glow: "group-hover:shadow-fuchsia-500/30",
       borderGlow: "group-hover:border-fuchsia-400"
