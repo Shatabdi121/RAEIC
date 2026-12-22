@@ -6,27 +6,14 @@ import newSpeaker119 from "../src/assets/spk19.jpg"
 import newSpeaker120 from "../src/assets/spk20.jpg"
 import newSpeaker121 from "../src/assets/spk21.jpg"
 import newSpeaker124 from "../src/assets/spk25.jpeg"
+import newSpeaker1000 from "../src/assets/kvd.png"
+import speaker12Img from '../src/assets/SpakerImage12.jpeg';
+import speaker5Img from '../src/assets/keynoteSpeaker5.jpeg';
+import speaker2Img from '../src/assets/keynoteSpeaker2.png';
 
 
 const speakersData = [
-  {
-      id: 19,
-      name: "Prof. Ashok Tripathy",
-      title: "Former Director General of CPRI (Bengaluru)",
-      image: newSpeaker101,
-      gradient: "from-rose-500 via-pink-500 to-red-500",
-      glow: "group-hover:shadow-rose-500/30",
-      borderGlow: "group-hover:border-rose-400"
-    },
-    {
-      id: 20,
-      name: "Shri Hare Krishna Ratha",
-      title: "Former Director of ITR, Chandipur",
-      image: newSpeaker104,
-      gradient: "from-orange-500 via-amber-500 to-yellow-500",
-      glow: "group-hover:shadow-orange-500/30",
-      borderGlow: "group-hover:border-orange-400"
-    },
+  
   {
       id: 119,
       name: "Dr. Ashwini Kumar Rath",
@@ -61,6 +48,39 @@ const speakersData = [
       glow: "group-hover:shadow-neutral-500/30",
       borderGlow: "group-hover:border-neutral-400"
     },
+     {
+      id: 126,
+      name: "Prof. K V D Prakash",
+      title: "Dean HRD, Centurion University of Technology and Management, Odisha",
+      image: newSpeaker1000,
+      gradient: "from-neutral-600 via-stone-600 to-zinc-700",
+      glow: "group-hover:shadow-neutral-500/30",
+      borderGlow: "group-hover:border-neutral-400"
+    },{
+        id: 6,
+        name: "Dr. Akshaya Kumar Moharana",
+        title: "EEPlus, Inc., Engineering consultant, in Irving, Texas, United States",
+        image: speaker2Img,
+        gradient: "from-teal-500 via-cyan-600 to-blue-600",
+        glow: "group-hover:shadow-teal-500/30",
+        borderGlow: "group-hover:border-teal-400"
+      },{
+          id: 10,
+          name: "Ms. Rasmita Samantaray",
+          title: "Senior Engineer, Hyundai Motor Europe Technical Centre, Germany",
+          image: speaker5Img,
+          gradient: "from-yellow-400 via-amber-500 to-orange-500",
+          glow: "group-hover:shadow-yellow-500/30",
+          borderGlow: "group-hover:border-yellow-400"
+        },{
+            id: 12,
+            name: "Mr. Sumanta Kumar Panda",
+            title: "Principal Consultant, Mizuho Bank, USA",
+            image: speaker12Img,
+            gradient: "from-green-500 via-lime-500 to-emerald-600",
+            glow: "group-hover:shadow-green-500/30",
+            borderGlow: "group-hover:border-green-400"
+          }
 ]
 
 const IndustrySpeakers = () => {

@@ -165,7 +165,7 @@ const speakersData = [
   
  {
     id: 10,
-    name: "Dr. Rasmita Samantaray",
+    name: "Ms. Rasmita Samantaray",
     title: "Senior Engineer, Hyundai Motor Europe Technical Centre, Germany",
     image: speaker5Img,
     gradient: "from-yellow-400 via-amber-500 to-orange-500",

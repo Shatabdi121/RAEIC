@@ -5,6 +5,11 @@ import newSpeaker4 from '../src/assets/newSpeaker4.png'
 import newSpeaker123 from "../src/assets/spk23.jpeg"
 import newSpeaker124 from "../src/assets/spk24.jpeg"
 import newSpeaker122 from "../src/assets/spk22.jpg"
+import newSpeaker200 from "../src/assets/smita.png"
+import newSpeaker201 from "../src/assets/wie3.jpeg"
+import newSpeaker202 from "../src/assets/Anita-Patra.jpg"
+
+
 const speakersData = [
   {
     id: 1,
@@ -25,7 +30,7 @@ const speakersData = [
     },
     {
       id: 3,
-      name: "Prof. Renu Sharma",
+      name: "Prof. (Dr.) Renu Sharma",
       title: "Addl. Dean Student Affairs ,FET, Siksha ‘O’ Anusandhan University",
       image: newSpeaker122,
       gradient: "from-amber-500 via-orange-500 to-red-500",
@@ -46,6 +51,30 @@ const speakersData = [
       name: "Dr. Sakuntala Mohapatra",
       title: "Chair WiE IEEE Bhubaneswar Section",
       image: newSpeaker124,
+      gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
+      glow: "group-hover:shadow-fuchsia-500/30",
+      borderGlow: "group-hover:border-fuchsia-400"
+    },{
+      id: 6,
+      name: "Prof. (Dr.) Smita Mishra Panda",
+      title: "Professor and Director Research · Centurion University of Technology and Management",
+      image: newSpeaker200,
+      gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
+      glow: "group-hover:shadow-fuchsia-500/30",
+      borderGlow: "group-hover:border-fuchsia-400"
+    },{
+      id: 7,
+      name: "Dr. Ranjeeta Patel",
+      title: "Associate Professor & Dean(UG) CUPP, SoEE, KIIT-DU, Bhubaneswar",
+      image: newSpeaker201,
+      gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
+      glow: "group-hover:shadow-fuchsia-500/30",
+      borderGlow: "group-hover:border-fuchsia-400"
+    },{
+      id: 8,
+      name: "Prof. (Dr.) Anita Patra",
+      title: "Registrar and Professor, School of Management, Centurion University of Technology and Management",
+      image: newSpeaker202,
       gradient: "from-fuchsia-600 via-pink-600 to-rose-500",
       glow: "group-hover:shadow-fuchsia-500/30",
       borderGlow: "group-hover:border-fuchsia-400"
