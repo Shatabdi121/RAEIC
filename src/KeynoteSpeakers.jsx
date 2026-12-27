@@ -37,7 +37,7 @@ const speakersData = [
   ,{
     id: 11,
     name: "Prof. (Dr.) Preeti Bajaj",
-    title: " Chair-Elect IEEE India Council",
+    title: "Vice President IEEE Education Society and 2027 Chair India Council",
     image: speaker11Img,
     gradient: "from-violet-600 via-purple-600 to-indigo-600",
     glow: "group-hover:shadow-violet-500/30",
