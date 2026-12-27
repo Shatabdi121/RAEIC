@@ -51,7 +51,7 @@ const Patrons = () => {
             <h3 className="text-2xl font-bold text-slate-900 mb-2">Patron:</h3>
             <ul className="list-disc list-inside">
               <li>
-                Prof. Supriya Pattnaik, Vice-Chancellor, CUTM, Odisha,India
+                Prof. Supriya Pattnayak, Vice-Chancellor, CUTM, Odisha,India
               </li>
               <li>Prof. Anita Patra, Registrar, CUTM, Odisha,India</li>
               <li>Prof. Jagannath Padhi, Director, CUTM, Odisha,India</li>
