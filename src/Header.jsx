@@ -42,6 +42,7 @@ const Header = () => {
             {/* DESKTOP MENU */}
             <div className="hidden md:flex items-center space-x-3">
               <Link to="/" className="nav-link mr-2">HOME</Link>
+              <Link to="/schedule" className="nav-link">SCHEDULE</Link>
 
               {/* ABOUT */}
               <div className="relative group">
@@ -142,6 +143,9 @@ const Header = () => {
                   {/* HOME */}
                   <Link to="/" className="nav-link" onClick={handleNavClick}>
                     HOME
+                  </Link>
+                  <Link to="/schedule" className="nav-link" onClick={handleNavClick}>
+                    SCHEDULE
                   </Link>
 
                   {/* ABOUT */}
