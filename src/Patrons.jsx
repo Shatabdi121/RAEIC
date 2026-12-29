@@ -119,6 +119,8 @@ const Patrons = () => {
             <ul className="list-disc list-inside">
               <li>Prof. S. K. Samal, CUTM, BBSR</li>
               <li>Prof. M. K. Debnath, SOA, BBSR</li>
+              <li>Prof. Durga Prasad Tripathi, CUTM, BBSR</li>
+
             </ul>
           </div>
 
@@ -149,6 +151,7 @@ const Patrons = () => {
               <li>Prof. Satyasis Mishra, CUTM, Odisha, India</li>
               <li>Prof. Chinmayee Dora, CUTM, Odisha, India</li>
               <li>Prof. Sunil Kumar Mohapatra, CUTM, Odisha, India</li>
+              <li>Prof. Sanjay Kumar Jena, CUTM, Odisha, India</li>
             </ul>
           </div>
 
