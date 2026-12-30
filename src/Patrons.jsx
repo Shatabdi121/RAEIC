@@ -136,6 +136,7 @@ const Patrons = () => {
               <li>Prof. Ashish Ranjan Dash, CUTM, Odisha, India</li>
               <li>Prof. Tanmay Ray Chodhury, (NIT, Rourkela), India</li>
               <li>Prof. Nimay Chandra Giri, CUTM, Odisha, India</li>
+              <li>Prof. Sanjay Kumar Jena, CUTM, Odisha, India</li>
               <li>Prof. Rahul Ray, CUTM, Odisha, India</li>
               <li>Prof. Satyabrata Dash, GITAM, AP, India</li>
             </ul>
@@ -151,7 +152,6 @@ const Patrons = () => {
               <li>Prof. Satyasis Mishra, CUTM, Odisha, India</li>
               <li>Prof. Chinmayee Dora, CUTM, Odisha, India</li>
               <li>Prof. Sunil Kumar Mohapatra, CUTM, Odisha, India</li>
-              <li>Prof. Sanjay Kumar Jena, CUTM, Odisha, India</li>
             </ul>
           </div>
 
